@@ -23,7 +23,7 @@ This policy explains what information the OM640 Monitor app ("the app") handles 
 ## Backups and exports
 
 - You can export a backup file. The file is saved wherever you choose with the Android file picker, for example to Downloads or to Google Drive. Once it leaves the app, it is under your control, not mine.
-- Android may also back up app data to your Google account, depending on your device settings. This is managed by Android, not by the app.
+- The app is excluded from Android's automatic backup, so no copy of your data is stored in your Google account.
 
 ## Sharing
 

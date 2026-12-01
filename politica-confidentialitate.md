@@ -23,7 +23,7 @@ Această politică explică ce informații prelucrează aplicația OM640 Monitor
 ## Copii de siguranță și exporturi
 
 - Poți exporta o copie de siguranță. Fișierul se salvează unde alegi tu, prin selectorul de fișiere Android, de exemplu în Descărcări sau în Google Drive. Odată ieșit din aplicație, fișierul este sub controlul tău, nu al meu.
-- Android poate salva și datele aplicației în contul tău Google, în funcție de setările telefonului. Asta ține de sistemul Android, nu de aplicație.
+- Aplicația e exclusă din backup-ul automat Android, deci datele nu sunt copiate în contul tău Google.
 
 ## Partajare
 
