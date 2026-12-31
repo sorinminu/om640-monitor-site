@@ -22,7 +22,7 @@ An Android app for reading live data and fault codes from a diesel car through a
 
 ## Privacy
 
-The app works entirely on your phone. It has no account, no internet permission, and no analytics or advertising. Read the full [privacy policy](./privacy-policy.md).
+The app works entirely on your phone. It has no account, no analytics and no advertising. The internet permission is used only for the Google Play purchase. Read the full [privacy policy](./privacy-policy.md).
 
 ## Screenshots
 
